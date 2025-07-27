@@ -71,7 +71,7 @@ Complete command-line documentation and configuration options.
 
 ## Project Status
 
-**Current Version**: v4.1.0-Xentraxx
+**Current Version**: v4.1.1-Xentraxx (Documentation was created based on this version)
 **Maintenance**: Active development with bug fixes and feature improvements  
 
 > **Acknowledgment**: This project builds upon the original work by [TheLastGimbus](https://github.com/TheLastGimbus/GooglePhotosTakeoutHelper). We are grateful for their foundational contributions to the Google Photos Takeout ecosystem.
