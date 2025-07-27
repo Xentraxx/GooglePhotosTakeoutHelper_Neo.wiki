@@ -7,7 +7,6 @@
 - [Album Handling Modes](Album-Handling-Modes)
 - [Date Extraction Methods](Date-Extraction-Methods)
 - [Extension Fixing](Extension-Fixing)
-- [EXIF Metadata Processing](EXIF-Metadata-Processing)
 - [Duplicate Detection](Duplicate-Detection)
 
 ## 🔧 Configuration
