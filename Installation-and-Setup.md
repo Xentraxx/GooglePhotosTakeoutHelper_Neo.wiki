@@ -98,6 +98,9 @@ dart compile exe bin/gpth.dart -o gpth-linux        # Linux
 
 ## Required Dependencies
 
+### 7-zip
+7-zip will be used to extract your google takeout zips if installed. It is not necessary, but will improve the extraction speed compared to the native method.
+
 ### ExifTool Installation
 
 ExifTool is **required** for full functionality, especially for metadata writing and GPS coordinate handling. GPTH will work without it but with significantly reduced capabilities.
